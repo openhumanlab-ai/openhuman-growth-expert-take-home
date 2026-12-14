@@ -1,0 +1,30 @@
+{
+  "case_id": "fretday-us",
+  "as_of": "2026-09-28",
+  "synthetic": true,
+  "experiment_id": "E27",
+  "status": "complete",
+  "window_days": 14,
+  "complete_followup": true,
+  "assignment_verified": true,
+  "arms": [
+    {
+      "id": "E27-control",
+      "arm": "control",
+      "assigned": 5000,
+      "payers": 250,
+      "refunded_payers": 10,
+      "net_usd_per_kept_purchase": 50,
+      "net_d14_usd": 12000
+    },
+    {
+      "id": "E27-variant",
+      "arm": "variant",
+      "assigned": 5000,
+      "payers": 300,
+      "refunded_payers": 24,
+      "net_usd_per_kept_purchase": 40,
+      "net_d14_usd": 11040
+    }
+  ]
+}
